@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parva Chowdhury | Digital Playground</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Fonts: Syne (Display) and Space Mono (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="#" class="logo">PARVA.DEV</a>
+    <div class="nav-links">
+      <a href="#work">WORK</a>
+      <a href="#about">ABOUT</a>
+      <a href="#contact">SAY HELLO</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1 class="mega-title">
+        <span>DATA</span> <br>
+        <span>ENGINEER</span>
+      </h1>
+      <div class="neo-box" style="display:inline-block; margin-top:2rem; background:#FF6B6B;">
+        <p style="font-weight:700;">// BUILDING SCALABLE PIPELINES & BIG DATA SOLUTIONS</p>
+      </div>
+    </div>
+
+    <!-- Hero Photo -->
+    <div class="hero-photo-container">
+      <img src="images/profile.jpg" alt="Parva Chowdhury" class="hero-photo">
+      <div class="photo-sticker">ME!</div>
+    </div>
+
+    <!-- Decor Elements -->
+    <div class="sticker sticker-1">
+      <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 0L61.2 35.4L97.6 35.4L68.2 56.7L79.4 92.1L50 70.8L20.6 92.1L31.8 56.7L2.4 35.4L38.8 35.4L50 0Z"
+          fill="#FFEB3B" stroke="black" stroke-width="3" />
+      </svg>
+    </div>
+  </header>
+
+  <!-- Infinite Marquee -->
+  <div class="marquee-container">
+    <div class="marquee-content">
+      APACHE SPARK ★ SCALA ★ PYTHON ★ BIG DATA ★ ETL PIPELINES ★ TENSORFLOW ★ KERAS ★ APACHE SPARK ★ SCALA ★ PYTHON ★
+      BIG DATA ★ ETL PIPELINES ★ TENSORFLOW ★ KERAS
+    </div>
+  </div>
+
+  <main class="section-padding" id="work">
+    <h2 style="font-size:3rem; margin-bottom:3rem;">SELECTED MISSIONS <span
+        style="font-size:1rem; font-family:var(--font-body)">(EXPERIENCE)</span></h2>
+
+    <div class="ladder-container">
+
+      <!-- Step 2 (Top): HPE (Combined) -->
+      <div class="job-card ladder-step" style="border: 4px solid var(--main-color);">
+        <div class="card-header">
+          <img src="images/hpe.png" alt="HPE Logo" class="company-logo">
+          <span class="role-badge" style="background:var(--main-color); color:black;">Feb 2025 - Present</span>
+        </div>
+
+        <!-- Role 1: Current -->
+        <div style="border-left: 2px solid #ddd; padding-left: 1rem; margin-bottom: 1.5rem;">
+          <h3 style="margin-bottom:0.2rem;">Cloud Developer</h3>
+          <span style="font-size:0.8rem; font-weight:700; color:#555; display:block; margin-bottom:0.5rem;">Sep 2025 -
+            Present</span>
+          <p style="margin: 0.5rem 0; color:#555;">Developing scalable cloud solutions and optimizing backend
+            infrastructure.</p>
+          <div class="tech-tags">
+            <span class="skill-pill">LLM</span>
+            <span class="skill-pill">AI</span>
+            <span class="skill-pill">Python</span>
+          </div>
+        </div>
+
+        <!-- Role 2: Intern -->
+        <div style="border-left: 2px solid #ddd; padding-left: 1rem;">
+          <h3 style="margin-bottom:0.2rem;">R&D Intern</h3>
+          <span style="font-size:0.8rem; font-weight:700; color:#555; display:block; margin-bottom:0.5rem;">Feb 2025 -
+            Aug 2025</span>
+          <p style="margin: 0.5rem 0; color:#555;"></p>
+          <div class="tech-tags">
+            <span class="skill-pill">Scala</span>
+            <span class="skill-pill">Spark</span>
+            <span class="skill-pill">Delta Lake</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Arrow/Connector Upwards -->
+      <div class="ladder-connector">↑</div>
+
+      <!-- Step 1 (Bottom): Nokia -->
+      <div class="job-card ladder-step">
+        <div class="card-header">
+          <img src="images/nokia.jpg" alt="Nokia Logo" class="company-logo">
+          <span class="role-badge">May 2023 - Jan 2024</span>
+        </div>
+        <h3>ML Intern @ Nokia</h3>
+        <p style="margin: 1rem 0; color:#555;">Generated synthetic data using GANs and VAEs. Enhanced data diversity for
+          model training.</p>
+        <div class="tech-tags">
+          <span class="skill-pill">TensorFlow</span>
+          <span class="skill-pill">Python</span>
+          <span class="skill-pill">GANs</span>
+        </div>
+      </div>
+
+      <!-- Achievement Card (Kept separate or as a side quest? Integrated for now as separate block) -->
+      <!-- Moved achievement to be its own showcased item below or separate -->
+    </div>
+
+    <div style="margin-top: 4rem;">
+      <!-- Achievement Card -->
+      <div class="job-card" style="background:#4D96FF; color:white;">
+        <span class="role-badge" style="background:black; color:yellow;">WINNER 🏆</span>
+        <h3 style="color:white;"> Cyber AI Cup 2024</h3>
+        <p style="margin: 1rem 0;">Secured 1st place in the Cyber AI Cup 2024 (organized by Federation University,
+          Australia), competing against 699 teams from 522 universities across 109 countries, and was awarded a cash
+          prize of NZD
+          $3000.</p>
+        <span class="skill-pill" style="color:black;">#1 Global Rank</span>
+        <br>
+        <a href="https://drive.google.com/file/d/1wWTubv322EFM2Ycw2_QeffrhN5NYp1tC/view?usp=drive_link" target="_blank"
+          style="display:inline-block; margin-top:1rem; color:white; text-decoration:underline; font-weight:700;">VIEW
+          CERTIFICATE ↗</a>
+      </div>
+    </div>
+
+    <!-- Education Section -->
+    <div class="experience-grid" style="margin-top: 5rem;">
+      <h2 style="font-size:2.5rem; margin-bottom:2rem; grid-column: 1 / -1;">EDUCATION</h2>
+
+      <div class="job-card" style="background:#E1BEE7; grid-column: 1 / -1;">
+        <div class="card-header">
+          <!-- Placeholder for Uni Logo if available, or just text/icon -->
+          <span style="font-size:2rem; margin-right:1rem;">🎓</span>
+          <span class="role-badge" style="background:#7B1FA2; color:white;">2021 - 2025</span>
+        </div>
+        <h3>Manipal Institute of Technology</h3>
+        <p style="margin: 0.5rem 0; font-weight:700;">B.Tech in Information Technology</p>
+        <p style="margin: 0.5rem 0; color:#444;">Minor Specialization in Data Analytics.</p>
+        <div class="tech-tags">
+          <span class="skill-pill" style="border-color:#7B1FA2;">7.86 CGPA</span>
+          <!-- Random placeholder or omit? Better to omit specific GPA if unknown. I'll put 'Data Science' related tags -->
+          <span class="skill-pill" style="border-color:#7B1FA2;">IT</span>
+          <span class="skill-pill" style="border-color:#7B1FA2;">Engineering</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="experience-grid" style="margin-top: 5rem;">
+      <h2 style="font-size:2.5rem; margin-bottom:2rem; grid-column: 1 / -1;">LATEST RESEARCH</h2>
+
+      <!-- Springer Publication Card -->
+      <div class="job-card" style="background:#E0F7FA; grid-column: 1 / -1;">
+        <span class="role-badge" style="background:#0077B5;">Springer-Nature</span>
+        <h3>Identification and Mitigation of Advanced Cyber Threats</h3>
+        <p style="font-size: 0.9rem; color: #666; margin-bottom: 0.5rem;"><strong>Springer, Singapore</strong> · Jun 21,
+          2025</p>
+        <p style="margin: 1rem 0; color:#444;">In the face of escalating cyber threats, this work offers an in-depth
+          exploration of network intrusion detection, with a particular emphasis on identifying and mitigating advanced
+          cyber threats in real-world network environments. Utilizing the KISTI-IDS2023-CDMC dataset, a complex and
+          realistic platform for the development and evaluation of intrusion detection strategies, this work aims to
+          contribute to the global effort to bolster cybersecurity measures. This research provides valuable insights
+          and proposes innovative solutions that could potentially transform network security practices. The work is
+          structured to initially offer a thorough analysis of the dataset, followed by the introduction of the proposed
+          intrusion detection strategies, and concluding with an evaluation of these strategies in real-world scenarios.
+        </p>
+        <a href="https://link.springer.com/chapter/10.1007/978-981-96-1206-2_3" target="_blank" class="btn-brutal"
+          style="font-size: 0.8rem; padding: 0.5rem 1rem;">READ PAPER</a>
+      </div>
+    </div>
+
+  </main>
+
+  <section class="section-padding" id="about"
+    style="background:white; border-top:3px solid black; border-bottom:3px solid black;">
+    <div style="max-width:800px;">
+      <h2 style="font-size:3rem; margin-bottom:2rem;">WHO AM I?</h2>
+      <p style="font-size:1.5rem; margin-bottom:2rem;">
+        Data Engineer from Manipal Institute of Technology. I don't just write code;
+        <span class="highlight-text">I build data highways</span>.
+        Obsessed with optimization, clarity, and bold solutions.
+      </p>
+      <a href="https://drive.google.com/file/d/14tMAbk6VvmliZdpSvcYDLNTmQzfiqHsc/view?usp=sharing"
+        class="btn-brutal">DOWNLOAD MY RESUME</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <footer class="section-padding contact-section" id="contact">
+    <h3>READY TO START?</h3>
+    <br>
+    <a href="mailto:parvachowdhury2@gmail.com" class="big-link">LET'S TALK</a>
+    <br><br>
+    <div style="margin-top:2rem;">
+      <a href="https://github.com/parva-chowdhury" target="_blank" class="skill-pill"
+        style="background:black; color:white;">GITHUB</a>
+      <a href="https://www.linkedin.com/in/parva-chowdhury-0167871ab/" target="_blank" class="skill-pill"
+        style="background:black; color:white;">LINKEDIN</a>
+      <a href="https://leetcode.com/parva_chowdhury" target="_blank" class="skill-pill"
+        style="background:black; color:white;">LEETCODE</a>
+      <a href="https://orcid.org/0009-0005-2906-2023" target="_blank" class="skill-pill"
+        style="background:black; color:white;">ORCID</a>
+    </div>
+    <br>
+    <p style="font-size:0.8rem; margin-top:3rem;">© 2025 PARVA CHOWDHURY. NO RIGHTS RESERVED. COPY THIS DESIGN.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
